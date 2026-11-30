@@ -1,1 +1,55 @@
-IyBGb2xkZXIgT3JnYW5pemVyCgohW1B5dGhvbl0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9QeXRob24tMy54LWJsdWU/bG9nbz1weXRob24mbG9nb0NvbG9yPXdoaXRlKQoKQSBsaWdodHdlaWdodCBQeXRob24gYXV0b21hdGlvbiBzY3JpcHQgdGhhdCBjbGVhbnMgdXAgYW55IG1lc3N5IGZvbGRlciBieSBzb3J0aW5nIGl0cyBmaWxlcyBpbnRvIGNhdGVnb3JpemVkIHN1YmZvbGRlcnMg4oCUICoqSW1hZ2VzLCBWaWRlb3MsIE11c2ljLCBEb2NzLCBhbmQgT3RoZXJzKiog4oCUIGJhc2VkIG9uIGZpbGUgZXh0ZW5zaW9ucy4KCkJ1aWx0IGFzIHBhcnQgb2YgbXkgZGFpbHkgbWluaS1wcm9qZWN0IHN0cmVhazogc21hbGwsIGZpbmlzaGVkLCB3b3JraW5nIHRvb2xzIOKAlCBvbmUgcGVyIGRheS4KCiMjIOKcqCBGZWF0dXJlcwoKLSAqKk9uZS1jb21tYW5kIGNsZWFudXAqKiDigJQgcG9pbnQgaXQgYXQgYSBmb2xkZXIsIHJ1biBpdCwgZG9uZQotICoqU21hcnQgY2F0ZWdvcml6YXRpb24qKiDigJQgZmlsZXMgYXJlIG1hdGNoZWQgdG8gY2F0ZWdvcmllcyBieSBleHRlbnNpb24KLSAqKlNhZmUgYnkgZGVzaWduKiog4oCUIHN1YmZvbGRlcnMgYXJlIHNraXBwZWQgKG5ldmVyIG1vdmVkKSwgYW5kIG5vdGhpbmcgaXMgZXZlciBkZWxldGVkCi0gKipaZXJvIGRlcGVuZGVuY2llcyoqIOKAlCB1c2VzIG9ubHkgUHl0aG9uJ3Mgc3RhbmRhcmQgbGlicmFyeSAoYG9zYCArIGBzaHV0aWxgKQotICoqTGl2ZSBmZWVkYmFjayoqIOKAlCBwcmludHMgZXZlcnkgbW92ZSBpdCBtYWtlcywgZS5nLiBgcGhvdG8uanBnIC0+IEltYWdlc2AKCiMjIPCfl4LvuI8gU3VwcG9ydGVkIEZpbGUgVHlwZXMKCnwgQ2F0ZWdvcnkgfCBFeHRlbnNpb25zIHwKfCAtLS0gfCAtLS0gfAp8ICoqSW1hZ2VzKiogfCBgLmpwZ2AsIGAuanBlZ2AsIGAucG5nYCwgYC5naWZgIHwKfCAqKlZpZGVvcyoqIHwgYC5tcDRgLCBgLm1rdmAsIGAubW92YCB8CnwgKipNdXNpYyoqIHwgYC5tcDNgLCBgLndhdmAgfAp8ICoqRG9jcyoqIHwgYC5wZGZgLCBgLnR4dGAsIGAuZG9jeGAgfAp8ICoqT3RoZXJzKiogfCBBbnkgb3RoZXIgZmlsZSBleHRlbnNpb24gfAoKIyMg8J+agCBIb3cgdG8gUnVuCgoxLiBPcGVuIGBvcmdhbml6ZXIucHlgIGFuZCBzZXQgdGhlIGBGT0xERVJgIHZhcmlhYmxlIHRvIHRoZSBwYXRoIG9mIHRoZSBmb2xkZXIgeW91IHdhbnQgdG8gb3JnYW5pemU6CgogICBgYGBweXRob24KICAgRk9MREVSID0gciJDOlxVc2Vyc1xZb3VyTmFtZVxEb3dubG9hZHMiCiAgIGBgYAoKMi4gUnVuIHRoZSBzY3JpcHQ6CgogICBgYGBiYXNoCiAgIHB5dGhvbiBvcmdhbml6ZXIucHkKICAgYGBgCgojIyDimpnvuI8gSG93IEl0IFdvcmtzCgoxLiBgb3MubGlzdGRpcigpYCBzY2FucyB0aGUgdGFyZ2V0IGZvbGRlcgoyLiBFYWNoIGZpbGUncyBleHRlbnNpb24gaXMgZXh0cmFjdGVkIHdpdGggYG9zLnBhdGguc3BsaXRleHQoKWAgYW5kIG1hdGNoZWQgYWdhaW5zdCB0aGUgY2F0ZWdvcnkgdGFibGUKMy4gQ2F0ZWdvcnkgc3ViZm9sZGVycyBhcmUgY3JlYXRlZCBvbiBkZW1hbmQgKGBvcy5tYWtlZGlycyguLi4sIGV4aXN0X29rPVRydWUpYCkKNC4gRmlsZXMgYXJlIG1vdmVkIHdpdGggYHNodXRpbC5tb3ZlKClgOyBmb2xkZXJzIGFyZSBza2lwcGVkIHZpYSBhbiBgb3MucGF0aC5pc2ZpbGUoKWAgZ3VhcmQKCldhbnQgbW9yZSBjYXRlZ29yaWVzPyBKdXN0IGV4dGVuZCB0aGUgYFRZUEVTYCBkaWN0aW9uYXJ5IGF0IHRoZSB0b3Agb2YgYG9yZ2FuaXplci5weWAuCgojIyDwn5Go4oCN8J+SuyBBdXRob3IKCioqUHJhc2FkIEt1bWFyIFByYWRoYW4qKiDigJQgQ1NFIChBSSAmIE1MKSB1bmRlcmdyYWR1YXRlIGF0IEdJVEEgQXV0b25vbW91cyBDb2xsZWdlLCBCaHViYW5lc3dhci4KCi0gR2l0SHViOiBbQHByYXNhZGt1bWFyMTNdKGh0dHBzOi8vZ2l0aHViLmNvbS9wcmFzYWRrdW1hcjEzKQotIExpbmtlZEluOiBbcHJhc2FkLWt1bWFyXShodHRwczovL3d3dy5saW5rZWRpbi5jb20vaW4vcHJhc2FkLWt1bWFyLWI0N2JiNzM3OCkK
+# Folder Organizer
+
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+
+A lightweight Python automation script that cleans up any messy folder by sorting its files into categorized subfolders — **Images, Videos, Music, Docs, and Others** — based on file extensions.
+
+Built as part of my daily mini-project streak: small, finished, working tools — one per day.
+
+## ✨ Features
+
+- **One-command cleanup** — point it at a folder, run it, done
+- **Smart categorization** — files are matched to categories by extension
+- **Safe by design** — subfolders are skipped (never moved), and nothing is ever deleted
+- **Zero dependencies** — uses only Python's standard library (`os` + `shutil`)
+- **Live feedback** — prints every move it makes, e.g. `photo.jpg -> Images`
+
+## 🗂️ Supported File Types
+
+| Category | Extensions |
+| --- | --- |
+| **Images** | `.jpg`, `.jpeg`, `.png`, `.gif` |
+| **Videos** | `.mp4`, `.mkv`, `.mov` |
+| **Music** | `.mp3`, `.wav` |
+| **Docs** | `.pdf`, `.txt`, `.docx` |
+| **Others** | Any other file extension |
+
+## 🚀 How to Run
+
+1. Open `organizer.py` and set the `FOLDER` variable to the path of the folder you want to organize:
+
+   ```python
+   FOLDER = r"C:\Users\YourName\Downloads"
+   ```
+
+2. Run the script:
+
+   ```bash
+   python organizer.py
+   ```
+
+## ⚙️ How It Works
+
+1. `os.listdir()` scans the target folder
+2. Each file's extension is extracted with `os.path.splitext()` and matched against the category table
+3. Category subfolders are created on demand (`os.makedirs(..., exist_ok=True)`)
+4. Files are moved with `shutil.move()`; folders are skipped via an `os.path.isfile()` guard
+
+Want more categories? Just extend the `TYPES` dictionary at the top of `organizer.py`.
+
+## 👨‍💻 Author
+
+**Prasad Kumar Pradhan** — CSE (AI & ML) undergraduate at GITA Autonomous College, Bhubaneswar.
+
+- GitHub: [@prasadkumar13](https://github.com/prasadkumar13)
+- LinkedIn: [prasad-kumar](https://www.linkedin.com/in/prasad-kumar-b47bb7378)
